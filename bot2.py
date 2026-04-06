@@ -6,7 +6,7 @@ from aiogram.enums import ParseMode
 # --- КОНФИГУРАЦИЯ ---
 # 1. Получи новые токены! Старые из чата больше не используй.
 TELEGRAM_TOKEN = '8626391234:AAEaPGsgxrbEu1rfoZUgUBmrPmCh4Ev1qj8'
-DISCORD_TOKEN = 'MTQ5MDcyMjYwMzcyMjM0NjY2Nw.Gv-ueh.pXJtFYtMLaRbkYgO7Sv8Z_-HxIdpnvPJ6wV83g'
+DISCORD_TOKEN = 'MTQ5MDcyMjYwMzcyMjM0NjY2Nw.GgWxiX.aUqRuRIk3pUcmaGLumOIrPZzCwD3HR3RfcVBio'
 
 # 2. Твои проверенные ID (теперь как чистые числа)
 TG_CHAT_ID = -1002485765021
